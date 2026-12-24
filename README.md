@@ -66,6 +66,3 @@ touches the commercial Knock app's config at `.../Knock/config.json`.)
 - Tested on M3. The accelerometer interface is undocumented by Apple
   and may need adjustment on other chip generations (see the design
   doc).
-- `knockd` must be started manually with `sudo` each session — no
-  auto-start is set up (see design doc's Future Work for how to add a
-  LaunchDaemon later without changing any code).
